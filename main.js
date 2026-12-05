@@ -71,6 +71,7 @@ const {
 	buildMotionDetectionPatch,
 } = require('./lib/motionDetectionProfiles');
 const { createWebhookServer } = require('./lib/webhookServer');
+const { registerUsedResource } = require('./lib/usedResources');
 const { createStreamManager } = require('./lib/streamManager');
 const { createSnapshotCacheManager } = require('./lib/snapshotCacheManager');
 const { buildSnapshotAbsoluteFilePath } = require('./lib/snapshotCache');
@@ -2305,6 +2306,10 @@ class Motioneye extends utils.Adapter {
 		});
 
 		await this.webhookServer.start();
+		registerUsedResource(this, 'tcpPort', {
+			port: this.config.webhookPort,
+			bind: this.config.webhookBind || '0.0.0.0',
+		}).catch(() => {});
 	}
 
 	/**
