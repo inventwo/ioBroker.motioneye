@@ -244,6 +244,8 @@ If you like our work and would like to support us, we appreciate any donation.
 <!--
   ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+- (skvarel) Modified copyright year
 
 ### **WORK IN PROGRESS**
 - (@GermanBluefox) The port of the webhook server is reported to js-controller 8, which warns when a port is used twice
@@ -273,7 +275,7 @@ If you like our work and would like to support us, we appreciate any donation.
 
 MIT License
 
-Copyright (c) 2026 skvarel <skvarel@inventwo.com>
+Copyright (c) 2027 skvarel <skvarel@inventwo.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
